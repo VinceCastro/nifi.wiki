@@ -1,6 +1,8 @@
 Another **untested** method is to use this cool javascript script to use with Tampermonkey extension for Chrome, Firefox, ecc.
 
-Such script adds the following button to your github fork repo  ![](https://i.imgur.com/1YovS0p.png)  so you can keep your fork in sync with the upstream with just a click!
+Such script adds the following button to your github fork repo  
+![](https://i.imgur.com/1YovS0p.png)  
+so you can keep your fork in sync with the upstream with just a click!
 
 Script source page: https://greasyfork.org/zh-TW/scripts/373744-github-one-click-sync-fork
 
